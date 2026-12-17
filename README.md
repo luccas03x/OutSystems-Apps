@@ -1,4 +1,4 @@
-<h1 align="center">Semana do Programador 7X — OutSystems</h1>
+<h1 align="center">OutSystems Apps</h1>
 
 <p align="center">
   Apps feitos com OutSystems acompanhando as aulas do RafaOutSystems: um app de contatos e um sistema de controle de projetos, com versão web e mobile.
