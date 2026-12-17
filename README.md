@@ -29,23 +29,6 @@ As aulas também falam do mercado de OutSystems, de salários e de como começar
 - Status automático **EstourouOrcamento** quando as horas executadas passam das estimadas.
 - Os mesmos dados num **app de celular** e num **app web reativo**.
 
-## 📂 Organização das pastas
-
-```
-aula-01-primeiros-passos-app-de-contatos/   SP7XContato
-aula-02-app-de-projetos/                    AppProjeto (projetos, painel e Excel)
-aula-03-tarefas-graficos-e-mobile/          AppProjeto (tarefas), AppProjetoMobile e AppProjetoReact
-materiais/
-  Aplicacao_Playground_Contatos.xlsx        planilha importada na aula 1
-  AppProjeto-icone.jpg                      ícone do AppProjeto
-```
-
-## ▶️ Como refazer
-
-1. Crie uma conta gratuita (Personal Environment) no site da [OutSystems](https://www.outsystems.com/).
-2. Instale o **Service Studio**.
-3. Siga o README de cada aula. Na aula 1, a planilha da pasta `materiais` é importada para criar as entidades com os dados.
-
 ## 🛠️ Tecnologias
 
 - OutSystems 11
