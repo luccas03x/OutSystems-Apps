@@ -1,7 +1,7 @@
 <h1 align="center">OutSystems Apps</h1>
 
 <p align="center">
-  Apps feitos com OutSystems acompanhando as aulas do RafaOutSystems: um app de contatos e um sistema de controle de projetos, com versão web e mobile.
+    Apps feitos com OutSystems acompanhando as aulas do RafaOutSystems: um app de contatos e um sistema de controle de projetos, com um app web e outro de celular.
 </p>
 
 ## 📌 Sobre
